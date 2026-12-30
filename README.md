@@ -1,6 +1,6 @@
 # Nero_Skill_OffensiveMode
 
-The **offensive-mode** skill set for [Nero](https://github.com/misbah00/Nero) — 24 reusable
+The **offensive-mode** skill set for [Nero](https://github.com/misbah00/Nero) — 23 reusable
 workflows for authorized security assessments: recon, evidence handling, exploitation proof,
 reporting, smart-contract auditing, and Android dynamic analysis.
 
@@ -25,7 +25,7 @@ cp -r Nero_Skill_OffensiveMode/skills/* ~/.nero/skills/offensive/
 Verify:
 
 ```bash
-ls ~/.nero/skills/offensive | wc -l     # expect 24
+ls ~/.nero/skills/offensive | wc -l     # expect 23
 ```
 
 Then make sure Nero is running the offensive profile:
@@ -40,7 +40,7 @@ Skills are scoped per profile: the `dev` and `defensive` profiles will not see t
 
 ## What is inside
 
-24 skills, grouped by what they are for.
+23 skills, grouped by what they are for.
 
 ### Evidence and engagement state
 
@@ -78,7 +78,6 @@ Skills are scoped per profile: the `dev` and `defensive` profiles will not see t
 
 | Skill | What it covers |
 |---|---|
-| `immunefi-bounty-scoping` | Turning a bug-bounty program's Rules/Impacts text into an eligibility checklist, reward math, and a repo attack-surface map before hunting. |
 | `solidity-bug-bounty-audit-exclusion-hotfix-recon` | Mapping prior audit findings to exclusion-clause eligibility, and mining post-audit hotfixes for residual risk. |
 | `upgradeable-solidity-audit-accounting-access-control-triage` | Auditing a delegatecall proxy + module protocol: accounting invariants, access control, reentrancy, upgrade initializers. |
 
